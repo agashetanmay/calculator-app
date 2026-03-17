@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testng-results ignored="0" total="2" passed="2" failed="0" skipped="0">
+  <reporter-output>
+  </reporter-output>
+  <suite started-at="2025-12-08T23:01:35 IST" name="Surefire suite" finished-at="2025-12-08T23:01:35 IST" duration-ms="111">
+    <groups>
+      <group name="integration">
+        <method signature="calculatorappIT.calculatorIntegrationTest()[pri:0, instance:com.cal.integration.test.calculatorappIT@53f0a4cb]" name="calculatorIntegrationTest" class="com.cal.integration.test.calculatorappIT"/>
+      </group> <!-- integration -->
+    </groups>
+    <test started-at="2025-12-08T23:01:35 IST" name="Surefire test" finished-at="2025-12-08T23:01:35 IST" duration-ms="111">
+      <class name="com.cal.integration.test.calculatorappIT">
+        <test-method is-config="true" signature="setup()[pri:0, instance:com.cal.integration.test.calculatorappIT@53f0a4cb]" started-at="2025-12-08T23:01:35 IST" name="setup" description="setup the cal object and artifact folder" finished-at="2025-12-08T23:01:35 IST" duration-ms="10" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setup -->
+        <test-method signature="calculatorIntegrationTest()[pri:0, instance:com.cal.integration.test.calculatorappIT@53f0a4cb]" started-at="2025-12-08T23:01:35 IST" name="calculatorIntegrationTest" description="verify output file is created and content is matched " finished-at="2025-12-08T23:01:35 IST" duration-ms="48" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- calculatorIntegrationTest -->
+      </class> <!-- com.cal.integration.test.calculatorappIT -->
+      <class name="com.cal.integration.test.calculatorIT">
+        <test-method signature="calculatorIntegrationTest()[pri:0, instance:com.cal.integration.test.calculatorIT@1253e7cb]" started-at="2025-12-08T23:01:35 IST" name="calculatorIntegrationTest" finished-at="2025-12-08T23:01:35 IST" duration-ms="0" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- calculatorIntegrationTest -->
+      </class> <!-- com.cal.integration.test.calculatorIT -->
+    </test> <!-- Surefire test -->
+  </suite> <!-- Surefire suite -->
+</testng-results>
